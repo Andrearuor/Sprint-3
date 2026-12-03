@@ -26,7 +26,7 @@ export function resourcesGenerator() {
             <article class="resource-card">
             <h3>${item.title}</h3>
             <p>${item.note}</p>
-            <a href= "${item.url}" target="_blank" rel="noopener noreferrer">Visitar</a>
+            <a class="resource-link" href="${item.url}" target="_blank" rel="noopener noreferrer">Visitar</a>
             </article>
             `
         ).join("");

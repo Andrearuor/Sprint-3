@@ -40,7 +40,7 @@ export const resources = [
         ]
     },
     {
-        caterory: "Blogs y comunidades",
+        category: "Blogs y comunidades",
         items: [
             {title: "Smashing Magazine", url: "https://www.smashingmagazine.com", note: "Artículos y recursos sobre diseño web y desarrollo frontend."},
             {title: "A List Apart", url: "https://alistapart.com", note: "Publicación sobre estándares web, diseño y desarrollo."},

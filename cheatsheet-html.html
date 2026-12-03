@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cheatsheet JavaScript - Guía Rápida</title>
+    <meta
+      name="description"
+      content="Página web del feature sprint de Andrea Rubio"
+    />
+    <link rel="stylesheet" href="./css/css/reset.css" />
+    <link rel="stylesheet" href="./css/css/styles.css" />
+</head>
+<body>
+    <header id="header" class="header"></header>
+
+    <main class="container">
+        <h1>Guía de Referencia Rápida: HTML5</h1>
+
+        <!-- Navegación Sticky Interna por Anclas -->
+        <nav class="sticky-nav">
+            <ul>
+                <li><a href="#estructura">Estructura Base</a></li>
+                <li><a href="#semantica">Etiquetas Semánticas</a></li>
+                <li><a href="#formularios">Formularios</a></li>
+            </ul>
+        </nav>
+
+        <!-- Sección 1: Estructura Base -->
+        <section id="estructura" class="section">
+            <h2>Estructura Base HTML5</h2>
+            <p>Todo documento HTML5 requiere una estructura inicial con el doctype y metadatos fundamentales [4, 5].</p>
+            <pre class="card-cheatsheet"><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="es"&gt;
+  &lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Título de la página&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Contenido principal&lt;/h1&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+        </section>
+
+        <!-- Sección 2: Semántica -->
+        <section id="semantica" class="section">
+            <h2>Etiquetas Semánticas</h2>
+            <p>Las etiquetas semánticas ayudan a los motores de búsqueda y lectores de pantalla a entender la estructura [6, 7].</p>
+            <pre class="card-cheatsheet"><code>&lt;header&gt;
+  &lt;nav&gt;Enlaces de navegación&lt;/nav&gt;
+&lt;/header&gt;
+&lt;main&gt;
+  &lt;section&gt;Bloque temático&lt;/section&gt;
+  &lt;article&gt;Contenido independiente&lt;/article&gt;
+  &lt;aside&gt;Contenido secundario&lt;/aside&gt;
+&lt;/main&gt;
+&lt;footer&gt;Pie de página&lt;/footer&gt;</code></pre>
+        </section>
+
+        <!-- Sección 3: Formularios -->
+        <section id="formularios" class="section">
+            <h2>Formularios e Inputs</h2>
+            <p>Utiliza siempre etiquetas <code>&lt;label&gt;</code> vinculadas por el atributo <code>for</code> e <code>id</code> [8, 9].</p>
+            <pre class="card-cheatsheet"><code>&lt;form action="/enviar" method="POST"&gt;
+  &lt;label for="email"&gt;Correo Electrónico:&lt;/label&gt;
+  &lt;input type="email" id="email" name="email" required&gt;
+  
+  &lt;button type="submit"&gt;Enviar&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+        </section>
+    </main>
+
+    <footer id="footer" class="footer"></footer>
+    <script type="module" src="./js/main.js"></script>
+</body>
+</html>

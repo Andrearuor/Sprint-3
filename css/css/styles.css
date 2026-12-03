@@ -567,8 +567,12 @@ footer {
 
 /* RECURSOS */
 
-.tab-panel {
+.tab-content {
   display: none;
+}
+
+.tab-content.active{
+  display: block;
 }
 
 .tab-panel.active {
@@ -583,7 +587,7 @@ footer {
 
 .tabs-nav {
   display: flex;
-  flex-direction: column;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: center;
   padding: 20px;
@@ -611,12 +615,12 @@ footer {
   padding: 10px 20px;
   border: none;
   border-radius: 10px;
-  background-color: var(--color-background-card);
-  color: var(--color-secondary);
+  background-color: transparent;
+  color: var(--color-text);
   font-size: var(--font-size);
   font-weight: var(--font-weight);
   cursor: pointer;
-  transition: all 0.3s ease;
+  transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 .tab-btn:hover {
@@ -678,4 +682,57 @@ footer {
 
 .resource-link:hover {
   color: var(--color-button);
+}
+
+.sticky-nav {
+  position: sticky;
+  top: 15px;
+  background-color: var(--color-background-card);
+  padding: 12px 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+  z-index: 100;
+}
+
+.sticky-nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  flex-wrap: wrap;
+}
+
+.sticky-nav a {
+  text-decoration: none;
+  color: var(--color-accent);
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.sticky-nav a:hover {
+  color: var(--color-button);
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .sticky-nav {
+    display: none;
+  }
+}
+
+.card-cheatsheet {
+  padding: 10px;
+  background-color: var(--color-background-card);
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+  border-left: var(--color-primary) solid 4px;
+  border-radius: 10px;
+  margin: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  max-width: 100%;
+  overflow-x: auto;
+  box-sizing: border-box;
 }
