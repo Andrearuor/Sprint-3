@@ -7,6 +7,13 @@ export default function darkMode() {
 
     if (!darkModeBtn || !pageContainer)  return;
 
+    const savedTheme = localStorage.getItem('theme');
+    if (savedTheme === 'dark') {
+      pageContainer.classList.add('dark-mode');
+    } else if (savedTheme === 'light') {
+      pageContainer.classList.remove('dark-mode');
+    }
+
     const syncIcons = (isDark) => {
     if (iconSol && iconLuna) {
       iconSol.style.display = isDark ? "inline" : "none";
@@ -19,6 +26,7 @@ export default function darkMode() {
   darkModeBtn.addEventListener("click", () => {
     pageContainer.classList.toggle("dark-mode");
     const isDark = pageContainer.classList.contains("dark-mode");
+    localStorage.setItem('theme', isDark ? 'dark' : 'light');
     syncIcons(isDark);
   });
  }

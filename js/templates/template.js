@@ -24,7 +24,7 @@ export const header = `<div class="container header-content">
               <a href="about.html" class="nav-links">About</a>
               <a href="index.html#Skills" class="nav-links">Skills</a>
               <a href="index.html#Cheatsheets" class="nav-links">Cheatsheets</a>
-              <a href="index.html#Recursos" class="nav-links">Recursos</a>
+              <a href="recursos.html" class="nav-links">Recursos</a>
               <a href="contacto.html" class="nav-links">Contacto</a>
         </nav>
 
